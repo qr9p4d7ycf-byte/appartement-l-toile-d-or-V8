@@ -614,7 +614,9 @@
    ""
   ]
  },
- "cal": {},
+ "cal": {
+  "airbnb": true
+ },
  "faq": [
   {
    "q": [
@@ -718,17 +720,21 @@
   "url": ""
  },
  "legal": {
-  "owner": "",
-  "address": "",
-  "phone": "",
-  "siret": "",
+  "owner": "LES BRIMBELLES",
+  "address": "25 chemin Bellevue 88400 GERARDMER",
+  "phone": "06.89.72.33.65",
+  "siret": "83139346700012",
   "host": "GitHub, Inc.",
   "hostAddr": "88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis",
   "extra": [
    "",
    "",
    ""
-  ]
+  ],
+  "form": "SAS",
+  "capital": "100 €",
+  "email": "etoile.or.ge@gmail.com",
+  "rcs": "Epinal B 831 393 467"
  },
  "discover": [
   {
