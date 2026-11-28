@@ -605,14 +605,14 @@
   "minNights": 2,
   "kwhPrice": 0.25,
   "kwhPerNight": "10",
-  "cleaningFee": "10",
   "seasons": [],
   "discounts": [],
   "note": [
    "",
    "",
    ""
-  ]
+  ],
+  "cleaningFee": "10"
  },
  "cal": {
   "airbnb": true
